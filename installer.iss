@@ -1,6 +1,6 @@
 ; Inno Setup -asennusskripti SimpleBrowser Prolle
 #define MyAppName "SimpleBrowser Pro"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.0.4"
 #define MyAppPublisher "alexylivarvi-lang"
 #define MyAppURL "https://alexylivarvi-lang.github.io/simple-browser"
 #define MyAppExeName "SimpleBrowser.exe"
